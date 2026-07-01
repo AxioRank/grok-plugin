@@ -1,0 +1,29 @@
+{
+  "name": "axiorank",
+  "version": "0.1.0",
+  "description": "Govern your Grok coding agent: block destructive commands, secret exfiltration, and prompt-injected tool results locally and offline, then mint a signed Coding Session Seal.",
+  "author": {
+    "name": "AxioRank",
+    "email": "agents@axiorank.com",
+    "url": "https://www.axiorank.com"
+  },
+  "homepage": "https://www.axiorank.com/coding-agent-security",
+  "repository": "https://github.com/AxioRank/grok-plugin",
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "governance",
+    "agent-security",
+    "guardrails",
+    "hooks",
+    "mcp",
+    "prompt-injection",
+    "secret-scanning",
+    "axiorank"
+  ],
+  "skills": "./skills/",
+  "commands": "./commands/",
+  "mcpServers": "./.mcp.json",
+  "hooks": "./hooks/hooks.json",
+  "logo": "./assets/logo.png"
+}

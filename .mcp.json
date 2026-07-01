@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "axiorank": {
+      "type": "http",
+      "url": "https://app.axiorank.com/api/mcp-server/mcp",
+      "headers": {
+        "Authorization": "Bearer ${AXIORANK_API_KEY}"
+      },
+      "note": "AxioRank security-gateway MCP. Public discovery (health, protocol coverage) works with no key. Set AXIORANK_API_KEY for the full governance tools: score a proposed tool call, quarantine or revoke an agent, manage outbound policies, and search the audit trail."
+    }
+  }
+}

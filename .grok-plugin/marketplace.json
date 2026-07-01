@@ -1,0 +1,21 @@
+{
+  "name": "axiorank",
+  "description": "AxioRank coding-agent governance for Grok: block dangerous tool calls and prove the session was governed.",
+  "owner": {
+    "name": "AxioRank",
+    "email": "agents@axiorank.com"
+  },
+  "plugins": [
+    {
+      "name": "axiorank",
+      "source": "./",
+      "description": "Block destructive commands, secret exfiltration, and prompt-injected tool results in Grok, locally and offline, then mint a signed Coding Session Seal.",
+      "category": "security",
+      "homepage": "https://www.axiorank.com/coding-agent-security",
+      "keywords": ["axiorank", "security", "guardrails", "prompt injection", "secret scanning"],
+      "author": {
+        "name": "AxioRank"
+      }
+    }
+  ]
+}
